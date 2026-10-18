@@ -9,7 +9,6 @@
 |------------ | ------------- | ------------- | -------------|
 |**riskOrigin** | **String** | Risk origin |  [optional] |
 |**hasZeroToleranceViolation** | **Boolean** | Has zero-tolerance violation |  [optional] |
-|**deterministicValidatorChanges** | **List&lt;Object&gt;** | Deterministic validator changes |  [optional] |
 
 
 

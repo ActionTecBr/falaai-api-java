@@ -1,9 +1,9 @@
 # sdks/java/examples - exemplos java (canonicos)
 
-@version 1.4.0 | criado: 28/09/2026 17:22 | atualizado: 12/10/2026 17:09
+@version 1.4.0 | criado: 15/10/2026 18:49 | atualizado: 18/10/2026 00:35
 
 ## O que e
-Os 4 exemplos java (java) dos endpoints da API, EXPORTADOS DA LANDING PAGE (fonte unica
+Os 7 exemplos java (.java) - 4 endpoints + 3 variantes do WhatsApp - EXPORTADOS DA LANDING PAGE (fonte unica
 de verdade). Nunca editados a mao.
 
 ## Fonte unica de verdade
@@ -31,18 +31,20 @@ _generate_java_examples.mjs (prefixo _ = ferramenta, nao exemplo)
 ## Relatorio da ultima execucao
 | Data | Modo | Resultado |
 |------|------|-----------|
-| 12/10/2026 17:09 | verificacao (--check) | OK - 5 exemplos java 100% conforme a landing. |
+| 18/10/2026 00:35 | exportacao | OK - 7 exemplos java exportados da landing. |
 
 | Arquivo | Endpoint | Status | Gerado em |
 |---------|----------|--------|-----------|
-| HealthExample.java | GET  /v1/health | ok | 12/10/2026 15:44 |
-| TranscribeExample.java | POST /v1/audio/transcriptions | ok | 12/10/2026 15:44 |
-| DiagnoseExample.java | POST /v1/analyze/diagnostic | ok | 12/10/2026 15:44 |
-| AuditExample.java | POST /v1/analyze/riskAudit | ok | 12/10/2026 15:44 |
-| WhatsappExample.java | POST /v1/whatsapp/extractConversations | ok | 12/10/2026 15:44 |
+| HealthExample.java | GET  /v1/health | exportado (483 chars) | 18/10/2026 00:35 |
+| TranscribeExample.java | POST /v1/audio/transcriptions | exportado (994 chars) | 18/10/2026 00:35 |
+| DiagnoseExample.java | POST /v1/analyze/diagnostic | exportado (5146 chars) | 18/10/2026 00:35 |
+| AuditExample.java | POST /v1/analyze/riskAudit | exportado (3969 chars) | 18/10/2026 00:35 |
+| WhatsappExample_preview.java | POST /v1/whatsapp/extractConversations | exportado (1336 chars) | 18/10/2026 00:35 |
+| WhatsappExample_periodo.java | POST /v1/whatsapp/extractConversations | exportado (1339 chars) | 18/10/2026 00:35 |
+| WhatsappExample_janelas.java | POST /v1/whatsapp/extractConversations | exportado (1453 chars) | 18/10/2026 00:35 |
 
 ## Datas
-- Criacao:     28/09/2026 17:22
-- Atualizacao: 12/10/2026 17:09
+- Criacao:     15/10/2026 18:49
+- Atualizacao: 18/10/2026 00:35
 
 Gerado automaticamente por _generate_java_examples.mjs - NAO edite a mao.

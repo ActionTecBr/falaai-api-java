@@ -24,6 +24,7 @@
 |**conversationsSelected** | **Integer** | Final conversations returned |  |
 |**voiceNote** | **Boolean** | Voice/video medias were transcribed |  |
 |**expression** | **Boolean** | Visual expressions were described |  |
+|**windows** | **Integer** | Explicit windows used (0 &#x3D; simple start/end range) |  |
 
 
 

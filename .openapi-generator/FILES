@@ -31,6 +31,7 @@ docs/LocationInner.md
 docs/MessageResponse.md
 docs/Participant.md
 docs/ParticipantDiagnostic.md
+docs/ResponseExtractConversationsV1WhatsappExtractconversationsPost.md
 docs/RiskAuditAnalysisV2.md
 docs/RiskAuditAppliedActionV2.md
 docs/RiskAuditAudioEventModelV2.md
@@ -71,6 +72,13 @@ docs/WhatsappApi.md
 docs/WhatsappConversation.md
 docs/WhatsappConversationsResponse.md
 docs/WhatsappMeta.md
+docs/WhatsappPreviewItem.md
+docs/WhatsappPreviewItemBreakdown.md
+docs/WhatsappPreviewItemCredits.md
+docs/WhatsappPreviewItemMedia.md
+docs/WhatsappPreviewParams.md
+docs/WhatsappPreviewResponse.md
+docs/WhatsappPreviewWindow.md
 docs/WhatsappSpeaker.md
 docs/WhatsappUsage.md
 git_push.sh
@@ -130,6 +138,7 @@ src/main/java/com/falaai/model/LocationInner.java
 src/main/java/com/falaai/model/MessageResponse.java
 src/main/java/com/falaai/model/Participant.java
 src/main/java/com/falaai/model/ParticipantDiagnostic.java
+src/main/java/com/falaai/model/ResponseExtractConversationsV1WhatsappExtractconversationsPost.java
 src/main/java/com/falaai/model/RiskAuditAnalysisV2.java
 src/main/java/com/falaai/model/RiskAuditAppliedActionV2.java
 src/main/java/com/falaai/model/RiskAuditAudioEventModelV2.java
@@ -165,6 +174,13 @@ src/main/java/com/falaai/model/WebhookListResponse.java
 src/main/java/com/falaai/model/WhatsappConversation.java
 src/main/java/com/falaai/model/WhatsappConversationsResponse.java
 src/main/java/com/falaai/model/WhatsappMeta.java
+src/main/java/com/falaai/model/WhatsappPreviewItem.java
+src/main/java/com/falaai/model/WhatsappPreviewItemBreakdown.java
+src/main/java/com/falaai/model/WhatsappPreviewItemCredits.java
+src/main/java/com/falaai/model/WhatsappPreviewItemMedia.java
+src/main/java/com/falaai/model/WhatsappPreviewParams.java
+src/main/java/com/falaai/model/WhatsappPreviewResponse.java
+src/main/java/com/falaai/model/WhatsappPreviewWindow.java
 src/main/java/com/falaai/model/WhatsappSpeaker.java
 src/main/java/com/falaai/model/WhatsappUsage.java
 src/test/java/com/falaai/api/AnalysisApiTest.java
@@ -197,6 +213,7 @@ src/test/java/com/falaai/model/LocationInnerTest.java
 src/test/java/com/falaai/model/MessageResponseTest.java
 src/test/java/com/falaai/model/ParticipantDiagnosticTest.java
 src/test/java/com/falaai/model/ParticipantTest.java
+src/test/java/com/falaai/model/ResponseExtractConversationsV1WhatsappExtractconversationsPostTest.java
 src/test/java/com/falaai/model/RiskAuditAnalysisV2Test.java
 src/test/java/com/falaai/model/RiskAuditAppliedActionV2Test.java
 src/test/java/com/falaai/model/RiskAuditAudioEventModelV2Test.java
@@ -232,5 +249,12 @@ src/test/java/com/falaai/model/WebhookListResponseTest.java
 src/test/java/com/falaai/model/WhatsappConversationTest.java
 src/test/java/com/falaai/model/WhatsappConversationsResponseTest.java
 src/test/java/com/falaai/model/WhatsappMetaTest.java
+src/test/java/com/falaai/model/WhatsappPreviewItemBreakdownTest.java
+src/test/java/com/falaai/model/WhatsappPreviewItemCreditsTest.java
+src/test/java/com/falaai/model/WhatsappPreviewItemMediaTest.java
+src/test/java/com/falaai/model/WhatsappPreviewItemTest.java
+src/test/java/com/falaai/model/WhatsappPreviewParamsTest.java
+src/test/java/com/falaai/model/WhatsappPreviewResponseTest.java
+src/test/java/com/falaai/model/WhatsappPreviewWindowTest.java
 src/test/java/com/falaai/model/WhatsappSpeakerTest.java
 src/test/java/com/falaai/model/WhatsappUsageTest.java

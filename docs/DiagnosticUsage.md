@@ -8,7 +8,7 @@
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
 |**characters** | **Integer** | Total characters analyzed |  |
-|**creditsConsumed** | **Integer** | Credits consumed: max(ceil(chars/500)*3, 3) * 5 |  |
+|**creditsConsumed** | **BigDecimal** | Credits consumed: per character, round(max(characters, 500) * 0.03, 2) |  |
 |**processingMs** | **Integer** | Total processing time in milliseconds |  |
 
 

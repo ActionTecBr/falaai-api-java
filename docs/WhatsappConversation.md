@@ -7,7 +7,7 @@
 
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
-|**conversationId** | **String** | Conversation identifier in the batch |  |
+|**conversationId** | **String** | Stable conversation id: yyyymmddhhmm-&lt;first speaker&gt;[-xN for &gt;2 speakers] |  |
 |**firstAt** | **String** | Real start (wall-clock, ISO) |  |
 |**lastAt** | **String** | Real end (wall-clock, ISO) |  |
 |**durationSeconds** | **BigDecimal** | (last - first) + last turn duration |  |

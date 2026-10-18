@@ -8,7 +8,7 @@
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
 |**characters** | **Integer** | Characters analyzed |  |
-|**creditsConsumed** | **Integer** | Credits consumed |  |
+|**creditsConsumed** | **BigDecimal** | Credits consumed |  |
 |**processingMs** | **Integer** | Processing time (ms) |  |
 
 

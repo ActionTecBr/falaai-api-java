@@ -9,3 +9,6 @@ tests/e2e/logs/
 tests/e2e/run_examples.*
 tests/e2e/run_docker.ps1
 examples/_generate_*.mjs
+
+# Lixeira (deletar/) - NUNCA versionar (v1.27.0)
+deletar/

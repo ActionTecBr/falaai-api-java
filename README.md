@@ -36,14 +36,14 @@ Maven:
 <dependency>
   <groupId>io.github.actiontecbr</groupId>
   <artifactId>falaai-api</artifactId>
-  <version>1.21.54</version>
+  <version>1.21.67</version>
 </dependency>
 ```
 
 Gradle:
 
 ```groovy
-implementation 'io.github.actiontecbr:falaai-api:1.21.54'
+implementation 'io.github.actiontecbr:falaai-api:1.21.67'
 ```
 
 ## Quickstart
@@ -60,9 +60,12 @@ FALAAI_API_KEY=fai_xxxxxxxx
 
 ### 3. Transcribe a call (audio -> text)
 
+> No audio file? See **[audio help](https://falaai.action.tec.br/api/audio-help)** for accepted formats and limits.
+
 ```java
 import com.falaai.ApiClient;
 import com.falaai.api.SpeechApi;
+import com.falaai.model.TranscriptionResponse;
 import java.io.File;
 
 ApiClient client = new ApiClient();
@@ -71,7 +74,7 @@ client.setBearerToken(System.getenv("FALAAI_API_KEY"));
 
 SpeechApi speechApi = new SpeechApi(client);
 
-var transcription = speechApi.createTranscriptionV1AudioTranscriptionsPost(
+TranscriptionResponse transcription = speechApi.createTranscriptionV1AudioTranscriptionsPost(
         new File("call.mp3"), "falaai-transcribe-1", "pt", "call_202609271408");
 
 System.out.println(new com.google.gson.GsonBuilder().setPrettyPrinting().create().toJson(transcription));
@@ -100,7 +103,9 @@ Expected response (abridged):
 import com.falaai.ApiClient;
 import com.falaai.api.AnalysisApi;
 import com.falaai.model.DiagnosticRequest;
+import com.falaai.model.DiagnosticResponse;
 import com.falaai.model.RiskAuditRequest;
+import com.falaai.model.RiskAuditV2Response;
 import java.math.BigDecimal;
 
 ApiClient client = new ApiClient();
@@ -109,21 +114,22 @@ client.setBearerToken(System.getenv("FALAAI_API_KEY"));
 AnalysisApi analysis = new AnalysisApi(client);
 
 String transcript = "Good morning, how can I help? I need to cancel my subscription.";
+String dialog = "Speaker 1: [00:00:00.100 - 00:00:03.100] Good morning, how can I help?\nSpeaker 2: [00:00:03.100 - 00:00:06.200] I need to cancel my subscription.";
 
 // 5 analyses in one call: summary, reason, action, topic, sentiment
 DiagnosticRequest diagReq = new DiagnosticRequest();
 diagReq.setText(transcript);
 diagReq.setLanguage("pt-BR");
 diagReq.setDurationSeconds(new BigDecimal("81.46"));
-var diagnostic = analysis.createDiagnosticV1AnalyzeDiagnosticPost(diagReq);
+DiagnosticResponse diagnostic = analysis.createDiagnosticV1AnalyzeDiagnosticPost(diagReq);
 
-// Compliance risk score + violations + auditable report
+// Compliance risk score + violations + auditable report (Risk Audit requires a diarized 'dialog', not 'text')
 RiskAuditRequest auditReq = new RiskAuditRequest();
-auditReq.setText(transcript);
+auditReq.setDialog(dialog);
 auditReq.setLanguage("pt-BR");
 auditReq.setResponseLanguage("pt-BR");
 auditReq.setDurationSeconds(new BigDecimal("81.46"));
-var audit = analysis.createRiskAuditV1AnalyzeRiskAuditPost(auditReq);
+RiskAuditV2Response audit = analysis.createRiskAuditV1AnalyzeRiskAuditPost(auditReq);
 ```
 
 ## What is FalaAI API?
@@ -168,6 +174,8 @@ FalaAI is **language-independent** - integrate at **any point** of your pipeline
 
 > These are **integration examples**, not certified native integrations. Any platform can integrate through **REST / cURL** - the standard, language-independent path. Native ingestion connectors are on the roadmap.
 
+**This SDK's language (Java):** FalaAI is language-independent; this package targets **Java** backends (your target platform does not need to be built in Java).
+
 ## BYOT - Bring Your Own Transcription
 
 Already have speech-to-text (Whisper, Deepgram, AssemblyAI, your own)? **Skip Transcription** and send the text straight to **Diagnostic** and/or **Risk Audit**. You only pay for what you use.
@@ -189,7 +197,7 @@ Already have speech-to-text (Whisper, Deepgram, AssemblyAI, your own)? **Skip Tr
 
 ## Examples
 
-Runnable examples in [`examples/`](./examples): `HealthExample.java`, `TranscribeExample.java`, `DiagnoseExample.java`, `AuditExample.java`, `WhatsappExample.java`.
+Runnable examples in [`examples/`](https://github.com/ActionTecBr/falaai-api-java/tree/main/examples): `HealthExample.java`, `TranscribeExample.java`, `DiagnoseExample.java`, `AuditExample.java`, `WhatsappExample.java`.
 
 ## Authentication
 
@@ -203,9 +211,10 @@ Non-2xx responses throw `com.falaai.ApiException`.
 import com.falaai.ApiClient;
 import com.falaai.ApiException;
 import com.falaai.api.HealthApi;
+import com.falaai.model.HealthResponse;
 
 try {
-    var health = new HealthApi(client).healthCheck();
+    HealthResponse health = new HealthApi(client).healthCheck();
     System.out.println(health.getStatus());
 } catch (ApiException e) {
     System.err.println("HTTP " + e.getCode() + ": " + e.getMessage());
@@ -224,7 +233,7 @@ try {
 | Requirement | Version |
 |---|---|
 | Java | 8+ |
-| API | v1.21.54 |
+| API | v1.21.67 |
 
 ## Documentation
 
@@ -237,7 +246,7 @@ try {
 
 ## Versioning
 
-Semantic versioning; the SDK version tracks the API version (`1.21.54`). See [CHANGELOG.md](CHANGELOG.md) and [Releases](https://github.com/ActionTecBr/falaai-api-java/releases).
+Semantic versioning; the SDK version tracks the API version (`1.21.67`). See [CHANGELOG.md](CHANGELOG.md) and [Releases](https://github.com/ActionTecBr/falaai-api-java/releases).
 
 ## Security
 

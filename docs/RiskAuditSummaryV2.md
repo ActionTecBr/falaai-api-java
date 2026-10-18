@@ -14,8 +14,6 @@
 |**blocked** | **Integer** | Blocked detections |  [optional] |
 |**audioEventsUsed** | **Integer** | Audio events used |  [optional] |
 |**audioEventsAggravated** | **Integer** | Audio events aggravated |  [optional] |
-|**macAudioApplied** | **Object** | MAC audio applied |  [optional] |
-|**mvadApplied** | **Object** | MVAD applied |  [optional] |
 |**totalParticipants** | **Integer** | Total participants |  [optional] |
 |**totalAgents** | **Integer** | Total agents |  [optional] |
 |**totalClients** | **Integer** | Total clients |  [optional] |

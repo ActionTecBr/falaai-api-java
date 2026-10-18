@@ -15,7 +15,6 @@
 |**positiveNegativeRatio** | **Object** | Positive:negative ratio |  [optional] |
 |**globalRiskSeverity** | **String** | Global risk severity code |  [optional] |
 |**globalRiskSeverityLabel** | **String** | Global risk severity label |  [optional] |
-|**globalRiskSeverityColor** | **String** | Global risk severity color |  [optional] |
 |**riskLikelihoodAvg** | **BigDecimal** | Risk likelihood avg |  [optional] |
 |**riskImpactAvg** | **BigDecimal** | Risk impact avg |  [optional] |
 
