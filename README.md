@@ -19,7 +19,7 @@ FalaAI is a set of **independent REST APIs**. You **do not** need FalaAI Transcr
 | An existing transcript | `AnalysisApi` — Diagnostic |
 | A transcript needing compliance analysis | `AnalysisApi` — Risk Audit |
 | An existing transcript needing both | Diagnostic + Risk Audit |
-| Your own STT provider (Whisper, Deepgram...) | Skip FalaAI Transcription |
+| Your own speech-to-text provider | Skip FalaAI Transcription |
 
 ```text
 Your STT                             ->  FalaAI Diagnostic  ->  FalaAI Risk Audit
@@ -36,14 +36,14 @@ Maven:
 <dependency>
   <groupId>io.github.actiontecbr</groupId>
   <artifactId>falaai-api</artifactId>
-  <version>1.21.67</version>
+  <version>2.21.273</version>
 </dependency>
 ```
 
 Gradle:
 
 ```groovy
-implementation 'io.github.actiontecbr:falaai-api:1.21.67'
+implementation 'io.github.actiontecbr:falaai-api:2.21.273'
 ```
 
 ## Quickstart
@@ -178,7 +178,7 @@ FalaAI is **language-independent** - integrate at **any point** of your pipeline
 
 ## BYOT - Bring Your Own Transcription
 
-Already have speech-to-text (Whisper, Deepgram, AssemblyAI, your own)? **Skip Transcription** and send the text straight to **Diagnostic** and/or **Risk Audit**. You only pay for what you use.
+Already have speech-to-text (your own engine or provider)? **Skip Transcription** and send the text straight to **Diagnostic** and/or **Risk Audit**. You only pay for what you use.
 
 ## SDK surface (Java)
 
@@ -197,7 +197,7 @@ Already have speech-to-text (Whisper, Deepgram, AssemblyAI, your own)? **Skip Tr
 
 ## Examples
 
-Runnable examples in [`examples/`](https://github.com/ActionTecBr/falaai-api-java/tree/main/examples): `HealthExample.java`, `TranscribeExample.java`, `DiagnoseExample.java`, `AuditExample.java`, `WhatsappExample.java`.
+Runnable examples in [`examples/`](https://github.com/ActionTecBr/falaai-api-java/tree/main/examples): `HealthExample.java`, `TranscribeExample.java`, `DiagnoseExample.java`, `AuditExample.java`, `WhatsappExample_preview.java`, `WhatsappExample_periodo.java`, `WhatsappExample_janelas.java`.
 
 ## Authentication
 
@@ -233,7 +233,7 @@ try {
 | Requirement | Version |
 |---|---|
 | Java | 8+ |
-| API | v1.21.67 |
+| API | v2.21.273 |
 
 ## Documentation
 
@@ -246,7 +246,7 @@ try {
 
 ## Versioning
 
-Semantic versioning; the SDK version tracks the API version (`1.21.67`). See [CHANGELOG.md](CHANGELOG.md) and [Releases](https://github.com/ActionTecBr/falaai-api-java/releases).
+Semantic versioning; the SDK version tracks the API version (`2.21.273`). See [CHANGELOG.md](CHANGELOG.md) and [Releases](https://github.com/ActionTecBr/falaai-api-java/releases).
 
 ## Security
 

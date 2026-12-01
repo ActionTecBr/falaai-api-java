@@ -9,7 +9,7 @@
 |------------ | ------------- | ------------- | -------------|
 |**id** | **String** | Usage log entry id |  |
 |**endpoint** | **String** | Endpoint called |  |
-|**creditsCost** | **Integer** | Credits consumed |  |
+|**creditsCost** | **BigDecimal** | Credits consumed |  |
 |**status** | **String** | Result status |  |
 |**errorsCount** | **Integer** | Errors count |  |
 |**createdAt** | **String** | ISO 8601 timestamp |  |

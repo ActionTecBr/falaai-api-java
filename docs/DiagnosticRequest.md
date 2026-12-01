@@ -26,6 +26,7 @@
 |---- | -----|
 | INBOUND | &quot;inbound&quot; |
 | OUTBOUND | &quot;outbound&quot; |
+| INTERNAL | &quot;internal&quot; |
 
 
 

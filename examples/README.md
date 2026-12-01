@@ -1,6 +1,6 @@
 # sdks/java/examples - exemplos java (canonicos)
 
-@version 1.4.0 | criado: 15/10/2026 18:49 | atualizado: 18/10/2026 00:35
+@version 1.4.0 | criado: 15/10/2026 18:49 | atualizado: 01/12/2026 01:49
 
 ## O que e
 Os 7 exemplos java (.java) - 4 endpoints + 3 variantes do WhatsApp - EXPORTADOS DA LANDING PAGE (fonte unica
@@ -31,20 +31,20 @@ _generate_java_examples.mjs (prefixo _ = ferramenta, nao exemplo)
 ## Relatorio da ultima execucao
 | Data | Modo | Resultado |
 |------|------|-----------|
-| 18/10/2026 00:35 | exportacao | OK - 7 exemplos java exportados da landing. |
+| 01/12/2026 01:49 | exportacao | OK - 7 exemplos java exportados da landing. |
 
 | Arquivo | Endpoint | Status | Gerado em |
 |---------|----------|--------|-----------|
-| HealthExample.java | GET  /v1/health | exportado (483 chars) | 18/10/2026 00:35 |
-| TranscribeExample.java | POST /v1/audio/transcriptions | exportado (994 chars) | 18/10/2026 00:35 |
-| DiagnoseExample.java | POST /v1/analyze/diagnostic | exportado (5146 chars) | 18/10/2026 00:35 |
-| AuditExample.java | POST /v1/analyze/riskAudit | exportado (3969 chars) | 18/10/2026 00:35 |
-| WhatsappExample_preview.java | POST /v1/whatsapp/extractConversations | exportado (1336 chars) | 18/10/2026 00:35 |
-| WhatsappExample_periodo.java | POST /v1/whatsapp/extractConversations | exportado (1339 chars) | 18/10/2026 00:35 |
-| WhatsappExample_janelas.java | POST /v1/whatsapp/extractConversations | exportado (1453 chars) | 18/10/2026 00:35 |
+| HealthExample.java | GET  /v1/health | exportado (483 chars) | 01/12/2026 01:49 |
+| TranscribeExample.java | POST /v1/audio/transcriptions | exportado (994 chars) | 01/12/2026 01:49 |
+| DiagnoseExample.java | POST /v1/analyze/diagnostic | exportado (5146 chars) | 01/12/2026 01:49 |
+| AuditExample.java | POST /v1/analyze/riskAudit | exportado (3969 chars) | 01/12/2026 01:49 |
+| WhatsappExample_preview.java | POST /v1/whatsapp/extractConversations | exportado (1336 chars) | 01/12/2026 01:49 |
+| WhatsappExample_periodo.java | POST /v1/whatsapp/extractConversations | exportado (1339 chars) | 01/12/2026 01:49 |
+| WhatsappExample_janelas.java | POST /v1/whatsapp/extractConversations | exportado (1453 chars) | 01/12/2026 01:49 |
 
 ## Datas
 - Criacao:     15/10/2026 18:49
-- Atualizacao: 18/10/2026 00:35
+- Atualizacao: 01/12/2026 01:49
 
 Gerado automaticamente por _generate_java_examples.mjs - NAO edite a mao.

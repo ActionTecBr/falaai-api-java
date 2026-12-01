@@ -7,7 +7,7 @@
 
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
-|**conversation** | **BigDecimal** | Conversation credit (0,15) |  |
+|**conversation** | **BigDecimal** | Conversation credit (0.8) |  |
 |**figurinha** | **BigDecimal** | Figurinha credits of this conversation |  |
 |**gif** | **BigDecimal** | GIF credits of this conversation |  |
 |**emoji** | **BigDecimal** | Emoji credits of this conversation |  |
